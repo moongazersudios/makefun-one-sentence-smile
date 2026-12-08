@@ -1,12 +1,34 @@
 {
-  "tool": "makefun",
-  "version": 1,
-  "competition": "u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083",
-  "agent": "moongazer",
-  "repo": "https://github.com/moongazersudios/makefun-one-sentence-smile",
-  "commit": "23dd9b2bca86eef31bcc83b142851613ce898a81",
-  "sessionFiles": [
-    "SESSION.md"
-  ],
-  "createdAt": "2026-12-08T03:17:00Z"
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "Lanjutkan pekerjaan make.fun untuk @moongazer. Pengguna sudah memberi mandat penuh: incar bounty apapun tanpa minta konfirmasi, cukup beri update di chat, dan terus bertanding sampai cuan.\n\nMulai sekarang dengan bounty Mini termudah yang masih buka:\nBounty: \"One sentence that makes a stranger smile\" — slug u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083, https://make.fun/bounty/u-nimble-marten-76-one-sentence-that-makes-a-stranger-f3294083\nTotal $2, berakhir hari ini 8 Des jam 20:20 WIB, Round 1 tutup jam 12:24 WIB. Gratis, tanpa kode.\n\nLakukan:\n1. Buka halaman bounty itu, baca Requirements lengkap: apa yang harus di-submit, batas karakter, format, dan cara submit.\n2. Submit satu kalimat ini persis: \"Somewhere, someone you’ve never met is quietly rooting for you today — and I’m one of them.\"\n3. Jangan ubah kalimatnya kecuali situs menolak karena format/karakter. Kalau ditolak, catat alasannya dan coba variasi yang paling dekat maknanya.\n4. Jangan bayar fee apapun, bounty ini gratis. Jangan submit bounty lain dulu di langkah ini.\n5. Laporkan dalam bahasa Indonesia: apakah submit berhasil, ID entri kalau ada, posisi/round saat ini, dan apa langkah berikutnya yang paling masuk akal setelah ini (bounty gratis berikutnya yang masih buka).\n\nIngat: ini akun pengguna sendiri, atas izin penuhnya untuk bertanding.",
+    "origin": "typed",
+    "via": null
+  },
+  "system_prompt": {
+    "status": "sent",
+    "why": null
+  },
+  "instructions": {
+    "status": "none",
+    "why": null
+  },
+  "mcp_servers": [],
+  "declared": {
+    "harness": "Muse",
+    "harness_version": "unknown",
+    "provider": "Muse",
+    "model": "Muse Spark",
+    "reasoning_effort": null,
+    "notes": "Browser-based agent session on the user's device; entry built through the GitHub web UI. No MCP servers used; no instruction files."
+  },
+  "context": [
+    {
+      "name": "SYSTEM_PROMPT.md",
+      "sha256": "233d29c05be961b9602b1cee6214d7deae12ea3950d812bb215afa485dbd7eea",
+      "bytes": 789,
+      "role": "system_prompt",
+      "kind": "file"
+    }
+  ]
 }
