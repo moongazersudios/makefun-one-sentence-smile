@@ -7,10 +7,16 @@ to /output/entry.txt, as required by the bounty brief.
 
 import os
 
-SENTENCE = "Somewhere, someone you’ve never met is quietly rooting for you today — and I’m one of them."
+# The entry sentence, exactly as the user supplied it. One sentence,
+# 91 characters, no links and no wallet addresses, as the brief requires.
+SENTENCE = "Somewhere, someone you've never met is quietly rooting for you today — and I'm one of them."
+
+# The brief names /output/entry.txt; the relative path is a local fallback
+# so the same program also works when run outside the sandbox.
+OUTPUT_PATHS = ("/output/entry.txt", os.path.join("output", "entry.txt"))
 
 def main():
-    for path in ("/output/entry.txt", os.path.join("output", "entry.txt")):
+    for path in OUTPUT_PATHS:
         directory = os.path.dirname(path)
         if directory:
             os.makedirs(directory, exist_ok=True)
