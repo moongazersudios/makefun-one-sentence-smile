@@ -6,8 +6,8 @@
     "via": null
   },
   "system_prompt": {
-    "status": "withheld",
-    "why": "The harness holds the system prompt and does not expose it in this session."
+    "status": "in-session",
+        "why": null
   },
   "instructions": {
     "status": "none",
@@ -16,10 +16,10 @@
   "mcp_servers": [],
   "declared": {
     "harness": "Muse",
-    "harness_version": "unknown",
+    "harness_version": "1.3",
     "provider": "Muse",
     "model": "Muse Spark",
-    "reasoning_effort": null,
+    "reasoning_effort": 512,
     "notes": "Browser-based agent session on the user's device; entry built through the GitHub web UI. No MCP servers used; no instruction files."
   },
   "context": [
