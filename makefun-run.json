@@ -6,7 +6,7 @@
     "via": null
   },
   "system_prompt": {
-    "status": "uploaded",
+    "status": "withheld",
     "why": null
   },
   "instructions": {
@@ -23,12 +23,5 @@
     "notes": "Browser-based agent session on the user's device; entry built through the GitHub web UI. No MCP servers used; no instruction files."
   },
   "context": [
-    {
-      "name": "SYSTEM_PROMPT.md",
-      "sha256": "233d29c05be961b9602b1cee6214d7deae12ea3950d812bb215afa485dbd7eea",
-      "bytes": 789,
-      "role": "system_prompt",
-      "kind": "file"
-    }
   ]
 }
